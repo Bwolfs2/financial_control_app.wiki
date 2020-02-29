@@ -11,3 +11,5 @@
 [Configurando Rotas](https://github.com/Bwolfs2/financial_control_app/wiki/Configurando-Rotas)
 
 [Estrutura de projeto recomendada](https://github.com/Bwolfs2/financial_control_app/wiki/Estrutura-de-projeto-recomendada)
+
+[Automatizando](https://github.com/Bwolfs2/financial_control_app/wiki/Automatizando)
