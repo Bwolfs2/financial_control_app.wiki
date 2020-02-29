@@ -45,9 +45,4 @@ Usado para intermediar uma conexão com componentes ou hardwares como por exempl
 
 Sempre que você pensar em manipulação de dados, pense em model. Ele é **responsável ** pela **leitura** e **escrita ** de **dados**, e também de suas **validações**.
 
-## Automatizando
-
-Agora que temos uma estrutura de projetos bem definida, testável e escalável, podemos pensar em automatizar alguns desses processos. Para isso usamos uma CLI chama Slidy, responsável por gerar templates com essa estrutura.
-
-Para instalar e usar o Slidy [acesse esse link](https://github.com/Flutterando/slidy).
 
