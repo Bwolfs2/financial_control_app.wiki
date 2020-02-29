@@ -4,4 +4,6 @@
 
 [Conhecendo o Modular](https://github.com/Bwolfs2/financial_control_app/wiki/Conhecendo-o-Modular)
 
+[Dividindo seu projeto em Módulos](https://github.com/Bwolfs2/financial_control_app/wiki/Dividindo-seu-projeto-em-M%C3%B3dulos)
+
 [Injeção de Dependencia](https://github.com/Bwolfs2/financial_control_app/wiki/Inje%C3%A7%C3%A3o-de-Depend%C3%AAncias)
